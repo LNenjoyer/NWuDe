@@ -42,7 +42,7 @@
             for (int i = 0; i < x; i++)
             {
                 Console.Write($"Podaj {i+1} liczbe: ");
-                a = Convert.ToInt16(Console.ReadLine());
+                a = Convert.ToInt32(Console.ReadLine());
                 b = NWD(a,b);
             }
             Console.WriteLine($"Wspólny dzielnik podanych liczb to: {b}");
